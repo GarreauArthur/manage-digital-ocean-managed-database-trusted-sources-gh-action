@@ -1,4 +1,4 @@
-name: 'Managed trusted sources of managed database (digital ocean) - node_v20'
+name: 'Managed trusted sources of managed database (digital ocean) - node_v24'
 description: 'Add or remove your runner public IP address to the trusted source of your digital ocean managed database'
 branding:
   icon: database
@@ -14,5 +14,5 @@ inputs:
     description: 'Digital Access Token'
     required: true
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
